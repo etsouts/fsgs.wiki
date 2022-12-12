@@ -7,29 +7,29 @@
 |   | <strike>Abstract</strike> |
 |   | Date Issued |
 |   | Contributor |
-|   | Date Created |
-|   | Creator |
-|   | Location Created |
-|   | Author |
-|   | Date Published |
-|   | Publisher |
-|   | Rights |
+|   | <strike>Date Created</strike> |
+|   | <strike>Creator</strike> |
+|   | <strike>Location Created</strike> |
+|   | <strike>Author</strike> |
+|   | <strike>Date Published</strike> |
+|   | <strike>Publisher</strike> |
+|   | <strike>Rights</strike> |
 |   | Acrual Method |
 |   | Source |
 |   | From Location |
 |   | Local Description |
 |   | Geo |
 |   | Spatial Coverage |
-|   | Temporal Coverage |
+|   | <strike>Temporal Coverage</strike> |
 |   | geochronological Era |
 |   | Geologic Description |
 |   | Color |
 |   | Extent |
-|   | Format |
-|   | Medium |
-|   | Event Description |
-|   | Citation |
-|   | Bibliographic Citation |
+|   | <strike>Format</strike> |
+|   | <strike>Medium</strike> |
+|   | <strike>Event Description</strike> |
+|   | <strike>Citation</strike> |
+|   | <strike>Bibliographic Citation</strike> |
 |   | Is Part Of |
 |   | Is Referenced By |
-|   | References |
+|   | <strike>References</strike> |
