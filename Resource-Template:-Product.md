@@ -1,10 +1,10 @@
-| Item | Products | Explanation |
+| UP_product | Terms | Explanation |
 | ------ | ------ | ------ |
 | Class | Agent |
-| Terms | Title | 
-|   | Date |
+| | Title | 
+|   | <strike>Date</strike> |
 |   | Description |
-|   | <strike>Abstract</strike> |
+|   | Abstract |
 |   | Date Issued |
 |   | Contributor |
 |   | Date Created |
@@ -14,22 +14,22 @@
 |   | Date Published |
 |   | Publisher |
 |   | Rights |
-|   | Acrual Method |
+|   | <strike>Acrual Method</strike> |
 |   | Source |
-|   | From Location |
-|   | Local Description |
-|   | Geo |
+|   | <strike>From Location</strike> |
+|   | <strike>Local Description</strike> |
+|   | <strike>Geo</strike> |
 |   | Spatial Coverage |
 |   | Temporal Coverage |
-|   | geochronological Era |
-|   | Geologic Description |
-|   | Color |
+|   | <strike>geochronological Era</strike> |
+|   | <strike>Geologic Description</strike> |
+|   | <strike>Color</strike> |
 |   | Extent |
 |   | Format |
 |   | Medium |
-|   | Event Description |
+|   | <strike>Event Description</strike> |
 |   | Citation |
 |   | Bibliographic Citation |
-|   | Is Part Of |
+|   | <strike>Is Part Of</strike> |
 |   | Is Referenced By |
 |   | References |
