@@ -1,4 +1,4 @@
-|UP_OchreBody | Terms | Explanation |
+|UP_OCHREbody | Terms | Explanation |
 | ------ | ------ | ------ |
 | Class | Agent |
 | | Title | 
