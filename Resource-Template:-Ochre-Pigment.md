@@ -1,6 +1,6 @@
 | UP_OCHREpigment | Terms | Explanation |
 | ------ | ------ | ------ |
-| Class | Agent |
+| Class | Substance |
 | | Title | 
 |   | <strike>Date</strike> |
 |   | Description |
