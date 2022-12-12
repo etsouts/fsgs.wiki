@@ -1,4 +1,4 @@
-The following class terms should be used for items entered: 
+The following class terms should be used for 'suggested class' when entering items:
 
 | Item  | Class  | Vocab | Mapping |
 | ------------- | ------------- | ------------- | ------------- |
