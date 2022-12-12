@@ -17,7 +17,19 @@
 |   | Acrual Method |
 |   | Source |
 |   | From Location |
-|   |  |
-|   |  |
-|   |  |
-|   |  |
+|   | Local Description |
+|   | Geo |
+|   | Spatial Coverage |
+|   | Temporal Coverage |
+|   | geochronological Era |
+|   | Geologic Description |
+|   | Color |
+|   | Extent |
+|   | Format |
+|   | Medium |
+|   | Event Description |
+|   | Citation |
+|   | Bibliographic Citation |
+|   | Is Part Of |
+|   | Is Referenced By |
+|   | References |
