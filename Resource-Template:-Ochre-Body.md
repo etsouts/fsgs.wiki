@@ -1,5 +1,5 @@
-| Item | Ochre Body |
-| ------ | ------ | 
+| Item | Ochre Body | Explanation |
+| ------ | ------ | ------ |
 | Class | Agent |
 | Terms | Title | 
 |   | Date |
