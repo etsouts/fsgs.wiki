@@ -1,7 +1,7 @@
 | UP_OCHREpigment | Terms | Explanation |
 | ------ | ------ | ------ |
 | Class | Substance |
-| | Title | 
+| | [Title](https://github.com/etsouts/fsgs/wiki/Title) | 
 |   | <strike>Date</strike> |
 |   | Description |
 |   | <strike>Abstract</strike> |
