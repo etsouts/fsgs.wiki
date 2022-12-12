@@ -1,7 +1,7 @@
-| Item | **Precedent** | Explanation |
+| | Terms | Explanation |
 | ------ | ------ | ------ |
 | Class | Bibliographic Resource |
-| Terms | Title | 
+|   | Title | 
 |   | Date |
 |   | Description |
 |   | <strike>Abstract</strike> |
