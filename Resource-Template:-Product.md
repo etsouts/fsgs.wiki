@@ -1,7 +1,7 @@
 | UP_product | Terms | Explanation |
 | ------ | ------ | ------ |
 | Class | Varies, see [protocol](https://github.com/etsouts/fsgs/wiki/Item-Class-Protocol) |
-| | Title | 
+| | [Title](https://github.com/etsouts/fsgs/wiki/Title) | 
 |   | <strike>Date</strike> |
 |   | Description |
 |   | Abstract |
