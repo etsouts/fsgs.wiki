@@ -2,9 +2,9 @@ The following class terms should be used for 'suggested class' when entering ite
 
 | Item  | Class  | Vocab | Mapping |
 | ------------- | ------------- | ------------- | ------------- |
-| Body |  Agent | Dublin Core | dcterms:agent |
-| Pigment |  Substance | Schema | schema.org:substance | 
-| Swatch | Property | Schema | schema.org:property |
+| Ochre Body |  Agent | Dublin Core | dcterms:agent |
+| Ochre Pigment |  Substance | Schema | schema.org:substance | 
+| Ochre Swatch | Property | Schema | schema.org:property |
 | Products | Product | Schema | schema.org:product |
 | Products | Physical Object | Dublin Core | dcterms:physicalobject |
 | Products | Book | Schema | schema.org:book |
