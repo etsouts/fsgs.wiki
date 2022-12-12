@@ -6,8 +6,8 @@ Unknown Prospect is the FSGS archive. It follows the following protocols:
 
 Resource Templates for items entered into the archive: 
 [Ochre Bodies](https://github.com/etsouts/fsgs/wiki/Resource-Template:-Ochre-Body),
-Ochre Pigments
-Ochre Swatches
-Products
-Precedents
-Source Materials
+[Ochre Pigments](https://github.com/etsouts/fsgs/wiki/Resource-Template:-Ochre-Pigment),
+[Ochre Swatches](https://github.com/etsouts/fsgs/wiki/Resource-Template:-Ochre-Swatch),
+[Products](https://github.com/etsouts/fsgs/wiki/Resource-Template:-Product),
+[Precedents](https://github.com/etsouts/fsgs/wiki/Resource-Template:-Precedents),
+[Source Materials](https://github.com/etsouts/fsgs/wiki/Resource-Template:-Source-Materials).
