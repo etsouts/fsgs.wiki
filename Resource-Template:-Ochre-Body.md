@@ -1,7 +1,7 @@
-| Item | Ochre Body | Explanation |
+| | Terms | Explanation |
 | ------ | ------ | ------ |
 | Class | Agent |
-| Terms | Title | 
+| | Title | 
 |   | Date |
 |   | Description |
 |   | <strike>Abstract</strike> |
