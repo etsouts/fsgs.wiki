@@ -5,7 +5,7 @@ The Field Studio Geontological Survey (FSGS) is a design research collective ass
 Unknown Prospect is the FSGS archive. It follows the following protocols:
 
 Resource Templates for items entered into the archive: 
-Ochre Bodies
+[Ochre Bodies](https://github.com/etsouts/fsgs/wiki/Resource-Template:-Ochre-Body),
 Ochre Pigments
 Ochre Swatches
 Products
