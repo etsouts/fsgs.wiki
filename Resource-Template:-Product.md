@@ -1,6 +1,6 @@
 | UP_product | Terms | Explanation |
 | ------ | ------ | ------ |
-| Class | Agent |
+| Class | Varies, see [protocol](https://github.com/etsouts/fsgs/wiki/Item-Class-Protocol) |
 | | Title | 
 |   | <strike>Date</strike> |
 |   | Description |
