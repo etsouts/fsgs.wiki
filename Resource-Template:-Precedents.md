@@ -1,7 +1,7 @@
 |UP_precedent | Terms | Explanation |
 | ------ | ------ | ------ |
 | Class | Bibliographic Resource |
-|   | Title | 
+|   | [Title](https://github.com/etsouts/fsgs/wiki/Title) | 
 |   | <strike>Date</strike> |
 |   | Description |
 |   | Abstract |
