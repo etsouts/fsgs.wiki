@@ -1,8 +1,8 @@
-| Item | Ochre Swatch | Explanation |
+| UP_OCHREswatch | Terms | Explanation |
 | ------ | ------ | ------ |
 | Class | Property |
-| Terms | Title | 
-|   | Date |
+|   | Title | 
+|   | <strike>Date</strike> |
 |   | Description |
 |   | <strike>Abstract</strike> |
 |   | Date Issued |
@@ -10,26 +10,26 @@
 |   | Date Created |
 |   | Creator |
 |   | Location Created |
-|   | Author |
-|   | Date Published |
-|   | Publisher |
+|   | <strike>Author</strike> |
+|   | <strike>Date Published</strike> |
+|   | <strike>Publisher</strike> |
 |   | Rights |
 |   | Acrual Method |
 |   | Source |
 |   | From Location |
-|   | Local Description |
-|   | Geo |
+|   | <strike>Local Description</strike> |
+|   | <strike>Geo</strike> |
 |   | Spatial Coverage |
-|   | Temporal Coverage |
+|   | <strike>Temporal Coverage</strike> |
 |   | geochronological Era |
-|   | Geologic Description |
+|   | <strike>Geologic Description</strike> |
 |   | Color |
 |   | Extent |
 |   | Format |
 |   | Medium |
 |   | Event Description |
-|   | Citation |
-|   | Bibliographic Citation |
+|   | <strike>Citation</strike> |
+|   | <strike>Bibliographic Citation</strike> |
 |   | Is Part Of |
 |   | Is Referenced By |
-|   | References |
+|   | <strike>References</strike> |
