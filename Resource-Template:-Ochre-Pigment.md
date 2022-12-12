@@ -1,8 +1,8 @@
-| Item | Ochre Body | Explanation |
+| UP_ochrepigment | Terms | Explanation |
 | ------ | ------ | ------ |
 | Class | Agent |
-| Terms | Title | 
-|   | Date |
+| | Title | 
+|   | <strike>Date</strike> |
 |   | Description |
 |   | <strike>Abstract</strike> |
 |   | Date Issued |
@@ -10,26 +10,26 @@
 |   | Date Created |
 |   | Creator |
 |   | Location Created |
-|   | Author |
-|   | Date Published |
-|   | Publisher |
-|   | Rights |
+|   | <strike>Author</strike> |
+|   | <strike>Date Published</strike> |
+|   | <strike>Publisher</strike> |
+|   | <strike>Rights</strike> |
 |   | Acrual Method |
 |   | Source |
 |   | From Location |
-|   | Local Description |
-|   | Geo |
+|   | <strike>Local Description</strike> |
+|   | <strike>Geo</strike> |
 |   | Spatial Coverage |
-|   | Temporal Coverage |
+|   | <strike>Temporal Coverage</strike> |
 |   | geochronological Era |
-|   | Geologic Description |
+|   | <strike>Geologic Description</strike> |
 |   | Color |
 |   | Extent |
 |   | Format |
-|   | Medium |
+|   | <strike>Medium</strike> |
 |   | Event Description |
-|   | Citation |
-|   | Bibliographic Citation |
+|   | <strike>Citation</strike> |
+|   | <strike>Bibliographic Citation</strike> |
 |   | Is Part Of |
 |   | Is Referenced By |
-|   | References |
+|   | <strike>References</strike> |
