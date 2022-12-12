@@ -1,4 +1,4 @@
-| UP_ochrepigment | Terms | Explanation |
+| UP_OCHREpigment | Terms | Explanation |
 | ------ | ------ | ------ |
 | Class | Agent |
 | | Title | 
